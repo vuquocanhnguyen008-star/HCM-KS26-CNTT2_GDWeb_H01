@@ -90,11 +90,11 @@ h1 {
 /* ===== Mục 4.6: Flexbox ===== */
 
 .header-inner {
+  display: flex;
   padding: 0.75rem 0;
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  /* HOAN_THIEN */
 }
 
 .logo {
@@ -114,12 +114,10 @@ h1 {
 }
 
 .card-list {
-  flex wrap: wrap;
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
-
-  /* HOAN_THIEN */
 }
-
 .card-footer {
   /* HOAN_THIEN */
 }
@@ -276,4 +274,40 @@ tfoot td {
 }
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
-/* PHA_2 */
+
+/* Ảnh co giãn, giữ tỉ lệ */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Thanh tìm kiếm không làm tràn ở 320px */
+.search-form input {
+  min-width: 0;
+  flex: 1;
+}
+
+/* Quy tắc gốc (điện thoại): header xếp dọc, kéo hết chiều ngang */
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Từ 768px: 3 thẻ/hàng, header một hàng */
+@media (min-width: 768px) {
+  .card {
+    flex-basis: 31%;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Từ 1024px: 5 thẻ/hàng */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 18%;
+  }
+}
