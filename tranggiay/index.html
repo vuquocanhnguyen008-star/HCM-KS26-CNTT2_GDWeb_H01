@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang Giấy Books - Nhà sách Online</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Trang Giấy Books</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#sach-moi">Sách mới</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-sach.html">Đặt sách</a></li>
+        </ul>
+      </nav>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="search-form" action="tim-kiem.html" method="get">
+        <label for="tu-khoa">Tìm sách</label>
+        <input name="q" type="text" id="tu-khoa" placeholder="Tên sách, tác giả...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Mỗi tuần một cuốn sách hay</h1>
+    <img class="banner" src="images/banner.jpg" alt="Ảnh giới thiệu Trang Giấy Books" width="1200" height="400">
+
+    <section id="sach-moi">
+      <h2 class="section-title">Sách mới về</h2>
+      <div class="card-list">
+        <article class="card">
+          <span class="badge">-20%</span>
+          <img src="images/sach-moi-1.jpg" width="400" height="600">
+          <h3>Hành trình xanh</h3>
+          <div class="card-footer">
+            <span class="price">96.000đ</span>
+            <a class="btn" href="dat-sach.html">Mua</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">-20%</span>
+          <img src="images/sach-moi-2.jpg" width="400" height="600">
+          <h3>Lập trình cùng bé</h3>
+          <div class="card-footer">
+            <span class="price">76.000đ</span>
+            <a class="btn" href="dat-sach.html">Mua</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">-20%</span>
+          <img src="images/sach-moi-3.jpg" width="400" height="600">
+          <h3>Bầu trời đêm</h3>
+          <div class="card-footer">
+            <span class="price">88.000đ</span>
+            <a class="btn" href="dat-sach.html">Mua</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">-20%</span>
+          <img src="images/sach-moi-4.jpg" width="400" height="600">
+          <h3>Bếp nhà mình</h3>
+          <div class="card-footer">
+            <span class="price">120.000đ</span>
+            <a class="btn" href="dat-sach.html">Mua</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">-20%</span>
+          <img src="images/sach-moi-5.jpg" width="400" height="600">
+          <h3>Thành phố mèo</h3>
+          <div class="card-footer">
+            <span class="price">65.000đ</span>
+            <a class="btn" href="dat-sach.html">Mua</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bang-gia">
+      <h2>Bảng giá</h2>
+      <table>
+        <caption>Giá sách theo hình thức</caption>
+        <thead>
+          <tr>
+            <th scope="col">Tên sách</th>
+            <th scope="col">Hình thức</th>
+            <th scope="col">Giá bìa</th>
+            <th scope="col">Giá bán</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" rowspan="2">Hành trình xanh</th>
+            <td>Bìa mềm</td>
+            <td>120.000</td>
+            <td>96.000</td>
+          </tr>
+
+          <tr>
+            <td>Bìa cứng</td>
+            <td>180.000</td>
+            <td>144.000</td>
+          </tr>
+
+          <tr>
+            <th scope="row">lập trình cùng bé</th>
+            <td>Bìa mềm</td>
+            <td>95.000</td>
+            <td>76.000</td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <td colspan="4">Miễn phí giao hàng cho đơn từ 300.000đ</td>
+          </tr>
+        </tfoot>
+      </table>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container">
+      <p>Trang Giấy Books – 26 Đinh Lễ, Hà Nội</p>
+      <p><a target="_blank" rel="noopener" href="https://www.facebook.com/tranggiay.demo">Facebook Trang Giấy Books</a>
+      </p>
+  </footer>
+  </div>
+</body>
+
+</html>

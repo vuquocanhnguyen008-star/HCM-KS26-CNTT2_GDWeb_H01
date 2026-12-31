@@ -1,0 +1,27 @@
+/* CSS do AI viết theo yêu cầu Mục 4.7 (có 3 lỗi). KHÔNG sửa file này. */
+img {
+  width: 100%;
+  height: 300px;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+@media (min-width: 768) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .card {
+    flex-basis: 31%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 20%;
+  }
+}

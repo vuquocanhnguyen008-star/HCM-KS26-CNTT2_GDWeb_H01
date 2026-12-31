@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt sách – Trang Giấy Books</title>
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Trang Giấy Books</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#sach-moi">Sách mới</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-sach.html">Đặt sách</a></li>
+        </ul>
+      </nav>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="search-form">
+        <label for="">Tìm sách</label>
+        <input type="text" id="tu-khoa" placeholder="Tên sách, tác giả...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt sách</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form method="post" action="xac-nhan.html" class="order-form">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" id="dien-thoai" name="dien_thoai" pattern="0[0-9]{9}" required>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-nhan">Ngày muốn nhận</label>
+        <input type="date" id="ngay-nhan" name="ngay_nhan" required>
+      </p>
+      <p>
+        <label for="">Tên sách</label>
+        <select id="ten-sach" name="ten_sach">
+          <option value="">-- Chọn --</option>
+          <option selected value="hanh-trinh-xanh">Hành Trình Xanh</option>
+          <option selected value="lap-trinh-cung-be">Lập trình cùng bé</option>
+          <option selected value="bau-troi-dem">Bầu trời đêm</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="so-cuon">Số cuốn</label>
+        <input type="number" id="so-cuon" name="so_cuon" min="1" max="5" value="1">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_cuon -->
+      </p>
+
+      <p>
+        Nhận hàng: </p>
+      <p>
+        <label for="nhan-hang-cua-hang">Lấy tại cửa hàng</label>
+        <input type="radio" id="nhan-hang-cua-hang" name="nhan_hang" value="cua-hang" checked>
+      </p>
+      <p>
+        <label for="nhan-hang-buu-cuc">Lấy ở bưu cục</label>
+        <input type="radio" id="nhan-hang-buu-cuc" name="nhan_hang" value="buu-cuc" checked>
+        <!-- HOAN_THIEN (Mục 4.3): radio Lấy tại cửa hàng, Lấy ở bưu cục -->
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-goi-qua" name="them" value="goi-qua"> <label for="them-goi-qua">Gói quà</label>
+        <input type="checkbox" id="them-thiep" name="them" value="thiep"> <label for="them-thiep">Thiệp</label>
+      </p>
+      <p>
+        <label for="dia-chi">Địa chỉ</label>
+        <textarea id="dia-chi" name="dia_chi" rows="4" maxlength="200"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="200" cho textarea -->
+      </p>
+      <p>
+        <button type="submit">Đặt sách</button>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Trang Giấy Books – 26 Đinh Lễ, Hà Nội</p>
+      <p><a href="https://www.facebook.com/tranggiay.demo" target="_blank" rel="noopener">Facebook Trang Giấy Books</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
